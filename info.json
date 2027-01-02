@@ -1,19 +1,19 @@
 {
     "currently_under_test": false,
     "days_until_next_test": 2,
-    "end_datetime": "2027-01-01T17:48:05.956184",
-    "end_epoch": 1798825685.956184,
+    "end_datetime": "2027-01-02T16:39:34.990001",
+    "end_epoch": 1798907974.990001,
     "issue_link": "https://github.com/FadeMind/hosts.extras/issues/new",
     "link": "https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.Spam/hosts",
     "name": "Add_Spam",
-    "previous_end_datetime": "2026-12-31T17:34:14.843959",
-    "previous_end_epoch": 1798738454.843959,
-    "previous_start_datetime": "2026-12-31T17:31:53.460092",
-    "previous_start_epoch": 1798738313.460092,
+    "previous_end_datetime": "2027-01-01T17:48:05.956184",
+    "previous_end_epoch": 1798825685.956184,
+    "previous_start_datetime": "2027-01-01T17:45:29.766638",
+    "previous_start_epoch": 1798825529.766638,
     "pyfunceble": {
         "config": {}
     },
     "raw_link": "https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.Spam/hosts",
-    "start_datetime": "2027-01-01T17:45:29.766638",
-    "start_epoch": 1798825529.766638
+    "start_datetime": "2027-01-02T16:38:08.409672",
+    "start_epoch": 1798907888.409672
 }
